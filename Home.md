@@ -13,11 +13,12 @@ Welcome to the Senilit wiki!
 2. References
 
 3. Specific requirements
-> 3.1
-> 3.1
-> 3.1
-> 3.1
-> 3.1
+> 3.1 External interfaces
+> 3.2 Functions
+> 3.3 Usability requirements
+> 3.4 Performance requirements
+> 3.5 Logical database requirements
+> 3.6 Design constraints
 
 
 
