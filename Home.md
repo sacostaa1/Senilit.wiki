@@ -11,7 +11,4 @@ Senilit is a student announcement platform with a modern design and an immersive
 
 
 
-[References](https://github.com/sacostaa1/Senilit/wiki/References)
-
-
 
