@@ -12,7 +12,15 @@ Welcome to the Senilit wiki!
   1.3.4 Limitations
  1.4 Definitions
 
+
+***
+
+
 2. References
+
+
+***
+
 
 3. Specific requirements
  3.1 External interfaces
