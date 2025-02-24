@@ -10,4 +10,5 @@ Team Members:
 * [Gabriela Sanabria](https://github.com/gabriela611)
 * [Juan C. Ramon](https://github.com/jcramonp)
 * [David Hernández](https://github.com/hdezdav).
+
 Proposed Solution (value proposition): Senilit addresses this need by offering a centralized and accessible platform where users can post and view university-related announcements in an intuitive way.
