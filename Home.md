@@ -1,17 +1,3 @@
-# ENTREGA 2
-## Diagrama de despliegue
-(insetar diagrama)
-
-## Diagrama de componentes
-
-## Diagrama de datos
-![componentes drawio](https://github.com/user-attachments/assets/0e12110b-b827-4ec1-a270-cf2ca8377101)
-
-
-
-
-
-
 # 🎓 Senilit Wiki
 🚀 Connecting students through a modern and intuitive announcement platform.
 
