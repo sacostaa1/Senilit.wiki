@@ -1,6 +1,6 @@
 ## 🎥 **Project Videos**  
 1. **First Video**: [Senilit Project Video](https://www.canva.com/design/DAGfrxlRqlI/BZRSFf5U5qR3TksscB2evA/watch?utm_content=DAGfrxlRqlI&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h218501ad6f)  
-2. **Second Video**: [Senilit Project Video 2](https://www.canva.com/)
+2. **Second Video**: [Senilit Project Video 2](https://youtu.be/xpxaGkK96IE)
 
 ---
 
