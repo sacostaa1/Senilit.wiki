@@ -1,6 +1,10 @@
 # 🎓 Senilit Wiki
 🚀 Connecting students through a modern and intuitive announcement platform.
 
+# Logo
+![image](https://github.com/user-attachments/assets/297ccb50-604c-4f71-8a69-0dbcf539cd6f)
+
+
 # 📌 Navigation
 🔹 [Introduction](https://github.com/sacostaa1/Senilit/wiki/Introduction) <br>
 🔹 [References](https://github.com/sacostaa1/Senilit/wiki/References) <br>
