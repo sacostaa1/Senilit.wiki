@@ -39,6 +39,28 @@
 - Stop overloading team members with tasks outside their expertise.  
 - Reduce unnecessary meetings that don’t contribute to progress.  
 
+## **Every person responsibilities inside senilit**
+### **Samuel Acosta:** 
+- Se encargó del diseño visual de la plataforma, asegurando que la interfaz fuera intuitiva y accesible.
+- Implementó las vistas principales en HTML, CSS y JavaScript, incluyendo la página de inicio, la lista de servicios y el detalle del servicio.
+- Se encargó del diseño responsive para que la plataforma se adaptara correctamente en dispositivos móviles.
+- Desarrolló el sistema de favoritos, permitiendo a los usuarios guardar sus servicios preferidos.
+
+### **Gabriela Sanabria**
+- Desarrolló la lógica del backend usando Django, incluyendo la lectura.
+- Se encargó de estructurar los modelos de datos y asegurar la correcta relación entre servicios y categorías.
+- Automatizó el proceso de actualización de los datos sin modificar la base de datos directamente.
+
+### **David Hernandez**
+- Realizó pruebas de integración y debugging para evitar errores en la carga de servicios.
+- Se encargó de integrar el frontend con el backend, asegurando la comunicación entre ambas partes mediante templates.
+- Aseguró que el estado de sesión del usuario se mantuviera activo durante la navegación.
+
+### **Juan Camilo Ramón**
+- Se encargó de realizar pruebas de usabilidad con estudiantes reales para validar la experiencia de navegación.
+- Supervisó la coherencia en los textos, botones y enlaces del sitio.
+- Propuso mejoras en la redacción de los servicios y en los mensajes que recibe el usuario.
+
 ---
 
 ## 🚀 **Next Steps**  
