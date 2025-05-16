@@ -4,6 +4,10 @@
 # Logo
 ![image](https://github.com/user-attachments/assets/297ccb50-604c-4f71-8a69-0dbcf539cd6f)
 
+## Colores
+Dos colores basicos que reflejan la facilidad que buscamos en Senilit y una combinación que nos 
+Tipografía: Moderna y fácil de leer, con fuentes limpias que den sensación de accesibilidad y tecnología.
+
 # Identity
 ## Mision
 Conectar y empoderar a la comunidad estudiantil de EAFIT a través de una plataforma digital que facilita el acceso a servicios como monitorías, clases extra, comidas, habitaciones en arriendo y más, de manera rápida, segura y eficiente. Buscamos crear un espacio donde los estudiantes puedan encontrar soluciones prácticas a sus necesidades diarias, fomentando el aprendizaje y el bienestar dentro de la universidad.
